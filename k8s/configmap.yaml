@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: admin-service-config
+  namespace: game-services
+data:
+  DB_HOST: "postgres-admin-service"
+  DB_PORT: "5432"
+  DB_NAME: "arcane_admin"
+  DB_USER: "postgres"
+  CORS_ORIGIN: "http://game-service:3000"
+  NODE_ENV: "production"
+  PORT: "3006"
+  ADMIN_ROLE_REQUIRED: "true"
